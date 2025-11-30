@@ -1,0 +1,10 @@
+[package]
+name = "syntactic"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chumsky = "0.11"
+logos = "0.15.1"
+tokio = { version = "1.48.0", features = ["full"] }
+tower-lsp = "0.20.0"

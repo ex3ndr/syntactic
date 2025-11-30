@@ -1,0 +1,33 @@
+fn factorial(n: i64) -> i64 {
+    if n <= 1 {
+        1
+    } else {
+        n * factorial(n - 1)
+    }
+}
+
+fn fibonacci(n: i64) -> i64 {
+    if n <= 1 {
+        n
+    } else {
+        fibonacci(n - 1) + fibonacci(n - 2)
+    }
+}
+
+fn main() {
+    x = 42;
+    msg = "hello";
+    arr = [1, 2, 3, 4, 5];
+
+    if x > 0 && msg == "hello" {
+        print(factorial(5));
+        print(fibonacci(10));
+        print(arr[0]);
+    }
+
+    i = 0;
+    while i < 5 {
+        print(arr[i]);
+        i = i + 1;
+    }
+}
